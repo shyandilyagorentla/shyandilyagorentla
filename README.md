@@ -147,8 +147,10 @@ Hyderabad, India
 
 ---
 
+
 ## Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyandilyagorentla)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shyandilyagorentla)
 
 Open to professional networking, technical collaborations, and software engineering opportunities.
