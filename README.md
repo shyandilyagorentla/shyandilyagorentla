@@ -4,6 +4,8 @@
 ### Java Full Stack Developer | Aspiring Software Engineer
 ### Incoming MSc Computer Science Student — BTH, Sweden
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://shyandilyagorentla.github.io/)
+
 ---
 
 ## About Me
